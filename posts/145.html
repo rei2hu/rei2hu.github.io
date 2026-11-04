@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset=UTF-8>
+<meta content="width=device-width,initial-scale=1" name=viewport>
+<link href=/style/style.css rel=stylesheet>
+<link href=/style/a11y.css rel=stylesheet>
+<link href=/favicon.svg rel=icon type=image/svg+xml>
+<script src=/scripts/image_loader.js></script>
+<script src=/scripts/tex-mml-chtml.js defer></script>
+<script>window.MathJax={tex:{inlineMath:[["$","$"]],displayMath:[["$$","$$"]],processEscapes:!0}}</script>
+<title>out of the frying pan into the fire</title>
+</head>
+<body>
+<nav class=site-nav id=nav>
+<a href=/ >home</a>
+<a href=/posts>posts</a>
+<div id=lights-container>
+<label title="toggle light/dark mode. only persistent with javascript">
+<input id=lights type=checkbox>
+lights
+<script src=/scripts/lights.js></script>
+</label>
+</div>
+</nav>
+<div class=template-body>
+<noscript class=noscript-warning>
+Javascript is necessary for displaying LaTeX, some demos that run algorithms directly on the page, and small cosmetic features like light/dark mode.
+</noscript>
+<nav class=posts-nav_top>
+<div class=posts-nav_before><a href=/./posts/144>&lt; 'just ask ai'</a></div>
+</nav>
+<h1 id=out-of-the-frying-pan-into-the-fire>out of the frying pan into the fire</h1>
+<p>I switched jobs over the entire AI narrative, approach, and rollout at my previous one sometime this year. While I don't think it was the wrong choice overall, it was quite a shock to witness development at this new place.</p>
+<p>I had to wait several weeks before getting access to everything, so I sat around twiddling my thumbs, doing various corporate onboarding and training tasks, and looking forward to starting work. When I finally got access to the codebase, the first thing I noticed was that I got rug pulled - the technology did not match up with the job description I applied for - I was put on a different project due to the powers above. Well that's ok, the technology was actually still within my skill set; I just listed them as medium proficiency. The second thing was that everything around this project was a mess, from processes to planning to development to release.</p>
+<p>To back up a bit, the reason I think this career move was a good choice is because the new company should be relatively stable despite whatever turn the, economy takes. And I'm all about stability and working somewhere for many years since I despise interviewing. As you may surmise, this is a big and old company that is still growing.</p>
+<p>So what's the project? I won't go into the details but it has direct oversight from executives at the company, which means there's a lot of emphasis placed on it succeeding. My placement here actually ended up being a backfill for someone who could not join due to some strict checks. Planning and development started earlier in the year, and if successful, it would generate very large returns. As an aside, I do think the business case sounds reasonable, though I'm no expert in that area and I've thought that everything I've worked on had a reasonable business case.</p>
+<p>So we're looking at a codebase that's only a couple of months old and worked on by a couple other devs, and it's a mess. Because of ai. I think in an earlier post I mention how improper use of ai causes years of tech debt in a short period of time, and I'm observing it right now. Dead code, overly complex and verbose code, code that doesn't work, bad design, random ai generated documentation scattered around - everything's there. I think these developers can barely do anything without the help of ai. I've heard things like "I ran out of tokens (for the month) after two days" and "Has anyone run out of tokens? I hit my limit" which coincides with a lack of productivity on their end. And the tech lead is going "hands off" after dumping a bomb on the codebase which resulted in 100+ tickets that had to be fixed within 2 weeks due to timelines that were committed to. The difference between this and my old job is that it's not several years of much better code that I invested time in being messed up, but some stuff I have minimal attachment to. I do still have issues with the code, especially when I have to build on top of it, but deal with that as it comes up. And I have my own corner of the project that I have full control over.</p>
+<p>As for all other aspects of the sdlc (software development life cycle), it's agile or at least it's supposed to be. All the meetings and organization is there, but none of it is done in a way that actually helps delivery. Requirements are poorly defined, refinement doesn't help, and ui designs usually include something unrelated to the requirements. By the time it gets down to a dev, or rather, gets down to me, I end up having to go to the actual users and figuring out what they're asking for, then redoing everything. The other devs… I think they're throwing the tickets straight to ai and then pushing whatever comes out. We actually got yelled at because the project initially shipped with issues that shouldn't have happened if using common sense; sounds harsh but I did agree with the points made.</p>
+<p>But like any job it also has ups. I enjoy working directly with users despite that being a result of the poor processes. And I also like having a QA team again and enjoy working with them. And no on-call anymore.</p>
+<nav class=posts-nav_bottom>
+<div class=posts-nav_before><a href=/./posts/144>&lt; 'just ask ai'</a></div>
+</nav>
+<div class=commit-container>
+<div class="commit-list de-emphasized">
+<span>History:</span>
+<details>
+<summary>2026-10-29 - add post 145</summary>
+<pre class=code-block><input id=code-block-325bd10494f9be2946debd96fe6a2c530af9214c-1 type=checkbox><label for=code-block-325bd10494f9be2946debd96fe6a2c530af9214c-1></label><code><span class=hljs-meta>@@ -0,0 +1,63 @@</span>
+<span class=hljs-addition>+# out of the frying pan into the fire</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+I switched jobs over the entire AI narrative, approach, and rollout at my</span>
+<span class=hljs-addition>+previous one sometime this year. While I don&#x27;t think it was the wrong choice</span>
+<span class=hljs-addition>+overall, it was quite a shock to witness development at this new place.</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+I had to wait several weeks before getting access to everything, so I sat around</span>
+<span class=hljs-addition>+twiddling my thumbs, doing various corporate onboarding and training tasks, and</span>
+<span class=hljs-addition>+looking forward to starting work. When I finally got access to the codebase, the</span>
+<span class=hljs-addition>+first thing I noticed was that I got rug pulled - the technology did not match</span>
+<span class=hljs-addition>+up with the job description I applied for - I was put on a different project due</span>
+<span class=hljs-addition>+to the powers above. Well that&#x27;s ok, the technology was actually still within my</span>
+<span class=hljs-addition>+skill set; I just listed them as medium proficiency. The second thing was that</span>
+<span class=hljs-addition>+everything around this project was a mess, from processes to planning to</span>
+<span class=hljs-addition>+development to release.</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+To back up a bit, the reason I think this career move was a good choice is</span>
+<span class=hljs-addition>+because the new company should be relatively stable despite whatever turn the,</span>
+<span class=hljs-addition>+economy takes. And I&#x27;m all about stability and working somewhere for many years</span>
+<span class=hljs-addition>+since I despise interviewing. As you may surmise, this is a big and old company</span>
+<span class=hljs-addition>+that is still growing.</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+So what&#x27;s the project? I won&#x27;t go into the details but it has direct oversight</span>
+<span class=hljs-addition>+from executives at the company, which means there&#x27;s a lot of emphasis placed on</span>
+<span class=hljs-addition>+it succeeding. My placement here actually ended up being a backfill for someone</span>
+<span class=hljs-addition>+who could not join due to some strict checks. Planning and development started</span>
+<span class=hljs-addition>+earlier in the year, and if successful, it would generate very large returns. As</span>
+<span class=hljs-addition>+an aside, I do think the business case sounds reasonable, though I&#x27;m no expert</span>
+<span class=hljs-addition>+in that area and I&#x27;ve thought that everything I&#x27;ve worked on had a reasonable</span>
+<span class=hljs-addition>+business case.</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+So we&#x27;re looking at a codebase that&#x27;s only a couple of months old and worked on</span>
+<span class=hljs-addition>+by a couple other devs, and it&#x27;s a mess. Because of ai. I think in an earlier</span>
+<span class=hljs-addition>+post I mention how improper use of ai causes years of tech debt in a short</span>
+<span class=hljs-addition>+period of time, and I&#x27;m observing it right now. Dead code, overly complex and</span>
+<span class=hljs-addition>+verbose code, code that doesn&#x27;t work, bad design, random ai generated</span>
+<span class=hljs-addition>+documentation scattered around - everything&#x27;s there. I think these developers</span>
+<span class=hljs-addition>+can barely do anything without the help of ai. I&#x27;ve heard things like &quot;I ran out</span>
+<span class=hljs-addition>+of tokens (for the month) after two days&quot; and &quot;Has anyone run out of tokens? I</span>
+<span class=hljs-addition>+hit my limit&quot; which coincides with a lack of productivity on their end. And the</span>
+<span class=hljs-addition>+tech lead is going &quot;hands off&quot; after dumping a bomb on the codebase which</span>
+<span class=hljs-addition>+resulted in 100+ tickets that had to be fixed within 2 weeks due to timelines</span>
+<span class=hljs-addition>+that were committed to. The difference between this and my old job is that it&#x27;s</span>
+<span class=hljs-addition>+not several years of much better code that I invested time in being messed up,</span>
+<span class=hljs-addition>+but some stuff I have minimal attachment to. I do still have issues with the</span>
+<span class=hljs-addition>+code, especially when I have to build on top of it, but deal with that as it</span>
+<span class=hljs-addition>+comes up. And I have my own corner of the project that I have full control over.</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+As for all other aspects of the sdlc (software development life cycle), it&#x27;s</span>
+<span class=hljs-addition>+agile or at least it&#x27;s supposed to be. All the meetings and organization is</span>
+<span class=hljs-addition>+there, but none of it is done in a way that actually helps delivery.</span>
+<span class=hljs-addition>+Requirements are poorly defined, refinement doesn&#x27;t help, and ui designs usually</span>
+<span class=hljs-addition>+include something unrelated to the requirements. By the time it gets down to a</span>
+<span class=hljs-addition>+dev, or rather, gets down to me, I end up having to go to the actual users and</span>
+<span class=hljs-addition>+figuring out what they&#x27;re asking for, then redoing everything. The other devs...</span>
+<span class=hljs-addition>+I think they&#x27;re throwing the tickets straight to ai and then pushing whatever</span>
+<span class=hljs-addition>+comes out. We actually got yelled at because the project initially shipped with</span>
+<span class=hljs-addition>+issues that shouldn&#x27;t have happened if using common sense; sounds harsh but I</span>
+<span class=hljs-addition>+did agree with the points made.</span>
+<span class=hljs-addition>+</span>
+<span class=hljs-addition>+But like any job it also has ups. I enjoy working directly with users despite</span>
+<span class=hljs-addition>+that being a result of the poor processes. And I also like having a QA team</span>
+<span class=hljs-addition>+again and enjoy working with them. And no on-call anymore.</span>
+</code></pre>
+</details>
+</div>
+</div>
+</div>
+<picture id=very-cute-picture><img onerror='load_backup_image("/scripts/cozy_reimu.bmp"),load_backup_image("/scripts/unamused_reimu.bmp")' srcset=reimu>
+</picture>
+</body>
+</html>
